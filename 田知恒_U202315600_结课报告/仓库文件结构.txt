@@ -1,0 +1,128 @@
+# 田知恒_U202315600_结课报告 - 仓库文件结构
+
+## 顶层目录
+```
+d:\homework\计算机视觉\田知恒_U202315600_结课报告\
+├── cv_comparison\
+├── yolo\
+├── 田知恒_U202315600_结课报告.docx
+└── 田知恒_U202315600_结课报告.pdf
+```
+
+## cv_comparison 文件夹结构
+```
+d:\homework\计算机视觉\田知恒_U202315600_结课报告\cv_comparison\
+├── benchmark_results\
+│   ├── benchmark_data.csv
+│   ├── chart_inference_time.png
+│   ├── chart_radar.png
+│   ├── chart_sensitivity.png
+│   ├── heatmap_img1.jpg.jpg
+│   ├── heatmap_img2.jpg.jpg
+│   ├── heatmap_img3.jpg.jpg
+│   ├── res_img1.jpg_FasterRCNN.jpg
+│   ├── res_img1.jpg_SSD300.jpg
+│   ├── res_img1.jpg_Traditional_HOG.jpg
+│   ├── res_img1.jpg_YOLOv8n.jpg
+│   ├── res_img2.jpg_FasterRCNN.jpg
+│   ├── res_img2.jpg_SSD300.jpg
+│   ├── res_img2.jpg_Traditional_HOG.jpg
+│   ├── res_img2.jpg_YOLOv8n.jpg
+│   ├── res_img3.jpg_FasterRCNN.jpg
+│   ├── res_img3.jpg_SSD300.jpg
+│   ├── res_img3.jpg_Traditional_HOG.jpg
+│   └── res_img3.jpg_YOLOv8n.jpg
+├── img1.jpg
+├── img2.jpg
+├── img3.jpg
+├── main.py
+└── yolov8n.pt
+```
+
+## yolo 文件夹结构
+```
+d:\homework\计算机视觉\田知恒_U202315600_结课报告\yolo\
+├── YOLO11使用必看.md
+├── YOLOv8使用必看.md
+├── datasets\
+│   └── coco128\
+│       ├── LICENSE
+│       ├── README.txt
+│       ├── images\
+│       └── labels\
+├── main\
+│   ├── .github\
+│   │   ├── ISSUE_TEMPLATE\
+│   │   ├── dependabot.yml
+│   │   └── workflows\
+│   ├── .gitignore
+│   ├── CITATION.cff
+│   ├── CONTRIBUTING.md
+│   ├── LICENSE
+│   ├── README.md
+│   ├── README.zh-CN.md
+│   ├── docker\
+│   │   ├── Dockerfile
+│   │   ├── Dockerfile-arm64
+│   │   ├── Dockerfile-conda
+│   │   ├── Dockerfile-cpu
+│   │   ├── Dockerfile-jetson-jetpack4
+│   │   ├── Dockerfile-jetson-jetpack5
+│   │   ├── Dockerfile-jetson-jetpack6
+│   │   ├── Dockerfile-python
+│   │   └── Dockerfile-runner
+│   ├── docs\
+│   │   ├── README.md
+│   │   ├── build_docs.py
+│   │   ├── build_reference.py
+│   │   ├── coming_soon_template.md
+│   │   ├── en\
+│   │   ├── mkdocs_github_authors.yaml
+│   │   └── overrides\
+│   ├── examples\
+│   │   ├── README.md
+│   │   ├── YOLOv8-Action-Recognition\
+│   │   ├── YOLOv8-CPP-Inference\
+│   │   ├── YOLOv8-LibTorch-CPP-Inference\
+│   │   ├── YOLOv8-ONNXRuntime\
+│   │   ├── YOLOv8-ONNXRuntime-CPP\
+│   │   ├── YOLOv8-ONNXRuntime-Rust\
+│   │   ├── YOLOv8-OpenCV-ONNX-Python\
+│   │   ├── YOLOv8-OpenCV-int8-tflite-Python\
+│   │   ├── YOLOv8-OpenVINO-CPP-Inference\
+│   │   ├── YOLOv8-Region-Counter\
+│   │   ├── YOLOv8-SAHI-Inference-Video\
+│   │   ├── YOLOv8-Segmentation-ONNXRuntime-Python\
+│   │   ├── heatmaps.ipynb
+│   │   ├── hub.ipynb
+│   │   ├── object_counting.ipynb
+│   │   ├── object_tracking.ipynb
+│   │   └── tutorial.ipynb
+│   ├── mkdocs.yml
+│   ├── predict.py
+│   ├── pyproject.toml
+│   ├── tests\
+│   │   ├── __init__.py
+│   │   ├── conftest.py
+│   │   ├── test_cli.py
+│   │   ├── test_cuda.py
+│   │   ├── test_engine.py
+│   │   ├── test_exports.py
+│   │   ├── test_integrations.py
+│   │   ├── test_python.py
+│   │   └── test_solutions.py
+│   ├── train_11.py
+│   ├── train_v8.py
+│   └── ultralytics\
+│       ├── __init__.py
+│       ├── cfg\
+│       ├── data\
+│       ├── engine\
+│       ├── hub\
+│       ├── models\
+│       ├── nn\
+│       ├── solutions\
+│       ├── trackers\
+│       └── utils\
+└── requirements.txt
+```
